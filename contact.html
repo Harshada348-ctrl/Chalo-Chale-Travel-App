@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Chalo Chale</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark site-navbar sticky-top">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="index.html"><i class="fa-solid fa-plane-departure me-2"></i>chalochale</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#siteMenu" aria-controls="siteMenu" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+                <div class="collapse navbar-collapse" id="siteMenu">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="destinations.html">Destinations</a></li>
+                        <li class="nav-item"><a class="nav-link" href="packages.html">Packages</a></li>
+                        <li class="nav-item"><a class="nav-link" href="booking.html">Booking</a></li>
+                        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="contact.html" aria-current="page">Contact</a></li>
+                    </ul>
+                    <div class="d-flex gap-2 ms-lg-3 py-2 py-lg-0">
+                        <a href="signup.html" class="btn btn-warning btn-sm">Sign up</a>
+                        <a href="login.html" class="btn btn-outline-light btn-sm">Login</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="content-page">
+        <section class="page-hero text-center">
+            <div class="container">
+                <span class="text-primary fw-bold text-uppercase">We’re here to help</span>
+                <h1 class="display-5 mt-2">Get in touch</h1>
+                <p class="lead text-muted mb-0">Questions about a destination or booking? Send our team a message.</p>
+            </div>
+        </section>
+        <section class="py-5">
+            <div class="container">
+                <div class="row g-4">
+                    <div class="col-lg-5">
+                        <div class="info-card mb-4"><i class="fas fa-envelope"></i><h2 class="h5 fw-bold mt-3">Email us</h2><p class="text-muted mb-0">hello@chalochale.example</p></div>
+                        <div class="info-card mb-4"><i class="fas fa-phone"></i><h2 class="h5 fw-bold mt-3">Call our team</h2><p class="text-muted mb-0">Available every day, 9:00 AM–6:00 PM</p></div>
+                        <div class="info-card"><i class="fas fa-headset"></i><h2 class="h5 fw-bold mt-3">Travel support</h2><p class="text-muted mb-0">We can help with trip ideas, bookings and travel questions.</p></div>
+                    </div>
+                    <div class="col-lg-7">
+                        <div class="card border-0 shadow-sm rounded-3 h-100">
+                            <div class="card-body p-4 p-md-5">
+                                <h2 class="h4 fw-bold mb-4">Send us a message</h2>
+                                <form action="#" method="post">
+                                    <div class="mb-3"><label class="form-label" for="contactName">Your name</label><input class="form-control" id="contactName" name="name" autocomplete="name" required></div>
+                                    <div class="mb-3"><label class="form-label" for="contactEmail">Email address</label><input class="form-control" id="contactEmail" name="email" type="email" autocomplete="email" required></div>
+                                    <div class="mb-3"><label class="form-label" for="contactSubject">Subject</label><input class="form-control" id="contactSubject" name="subject" required></div>
+                                    <div class="mb-4"><label class="form-label" for="contactMessage">Message</label><textarea class="form-control" id="contactMessage" name="message" rows="5" required></textarea></div>
+                                    <button type="submit" class="btn btn-primary px-4">Send message <i class="fas fa-paper-plane ms-2"></i></button>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer text-center py-3"><p class="mb-0">© 2026 Chalo Chale Travel App</p></footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Destinations | Chalo Chale</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark site-navbar sticky-top">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="index.html"><i class="fa-solid fa-plane-departure me-2"></i>chalochale</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#siteMenu" aria-controls="siteMenu" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+                <div class="collapse navbar-collapse" id="siteMenu">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="destinations.html" aria-current="page">Destinations</a></li>
+                        <li class="nav-item"><a class="nav-link" href="packages.html">Packages</a></li>
+                        <li class="nav-item"><a class="nav-link" href="booking.html">Booking</a></li>
+                        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    </ul>
+                    <div class="d-flex gap-2 ms-lg-3 py-2 py-lg-0">
+                        <a href="signup.html" class="btn btn-warning btn-sm">Sign up</a>
+                        <a href="login.html" class="btn btn-outline-light btn-sm">Login</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="content-page">
+        <section class="page-hero text-center">
+            <div class="container">
+                <span class="text-primary fw-bold text-uppercase">Find your next escape</span>
+                <h1 class="display-5 mt-2">Explore destinations</h1>
+                <p class="lead text-muted mb-0">From sunny coastlines to historic cities, find a trip that feels like yours.</p>
+            </div>
+        </section>
+
+        <section class="py-5 destination-section">
+            <div class="container">
+                <div class="d-flex flex-column flex-lg-row justify-content-between align-items-lg-center gap-3 mb-4"
+                    data-filter-toolbar>
+                    <div class="input-group search-control">
+                        <span class="input-group-text bg-white"><i class="fas fa-search text-muted"></i></span>
+                        <input type="search" class="form-control" placeholder="Search destinations"
+                            aria-label="Search destinations" data-filter-search>
+                    </div>
+                    <div class="d-flex flex-wrap gap-2" role="group" aria-label="Filter destinations">
+                        <button type="button" class="btn btn-sm btn-outline-primary rounded-pill active" data-filter="all" aria-pressed="true">All</button>
+                        <button type="button" class="btn btn-sm btn-outline-primary rounded-pill" data-filter="beach" aria-pressed="false">Beach</button>
+                        <button type="button" class="btn btn-sm btn-outline-primary rounded-pill" data-filter="culture" aria-pressed="false">Culture</button>
+                        <button type="button" class="btn btn-sm btn-outline-primary rounded-pill" data-filter="nature" aria-pressed="false">Nature</button>
+                        <button type="button" class="btn btn-sm btn-outline-primary rounded-pill" data-filter="city" aria-pressed="false">City</button>
+                    </div>
+                </div>
+                <div class="row g-4">
+                    <div class="col-12 col-md-6 col-lg-4" data-filter-item data-category="heritage culture">
+                        <article class="card destination-card h-100">
+                            <div class="destination-image-wrap"><img src="images/agra.jpg" alt="Taj Mahal in Agra" loading="lazy"><span class="badge bg-success destination-badge">Heritage</span></div>
+                            <div class="card-body"><h2 class="h5 card-title fw-bold">Agra</h2><span class="rating small"><i class="fas fa-star"></i> 4.8 <span class="text-muted">(120 reviews)</span></span><p class="card-text">See the Taj Mahal and discover the history of the Mughal capital.</p></div>
+                            <div class="card-footer bg-white border-0 pt-0"><a href="booking.html" class="btn btn-primary w-100">Plan an Agra trip</a></div>
+                        </article>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4" data-filter-item data-category="culture">
+                        <article class="card destination-card h-100">
+                            <div class="destination-image-wrap"><img src="images/jaipur.jpg" alt="Jaipur palace architecture" loading="lazy"><span class="badge bg-success destination-badge">Culture</span></div>
+                            <div class="card-body"><h2 class="h5 card-title fw-bold">Jaipur</h2><span class="rating small"><i class="fas fa-star"></i> 4.8 <span class="text-muted">(120 reviews)</span></span><p class="card-text">Wander through colorful bazaars, grand forts and pink city streets.</p></div>
+                            <div class="card-footer bg-white border-0 pt-0"><a href="booking.html" class="btn btn-primary w-100">Plan a Jaipur trip</a></div>
+                        </article>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4" data-filter-item data-category="beach">
+                        <article class="card destination-card h-100">
+                            <div class="destination-image-wrap"><img src="images/goa.jpg" alt="Goa beach" loading="lazy"><span class="badge bg-success destination-badge">Beach</span></div>
+                            <div class="card-body"><h2 class="h5 card-title fw-bold">Goa</h2><span class="rating small"><i class="fas fa-star"></i> 4.8 <span class="text-muted">(120 reviews)</span></span><p class="card-text">Unwind on the coast with lively markets, beaches and local cuisine.</p></div>
+                            <div class="card-footer bg-white border-0 pt-0"><a href="booking.html" class="btn btn-primary w-100">Plan a Goa trip</a></div>
+                        </article>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4" data-filter-item data-category="nature">
+                        <article class="card destination-card h-100">
+                            <div class="destination-image-wrap"><img src="images/mountain3.jpg" alt="Mountain scenery near Manali" loading="lazy"><span class="badge bg-success destination-badge">Mountains</span></div>
+                            <div class="card-body"><h2 class="h5 card-title fw-bold">Manali</h2><span class="rating small"><i class="fas fa-star"></i> 4.7 <span class="text-muted">(86 reviews)</span></span><p class="card-text">Take in alpine views and enjoy a refreshing break in the Himalayas.</p></div>
+                            <div class="card-footer bg-white border-0 pt-0"><a href="booking.html" class="btn btn-primary w-100">Plan a Manali trip</a></div>
+                        </article>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4" data-filter-item data-category="nature">
+                        <article class="card destination-card h-100">
+                            <div class="destination-image-wrap"><img src="images/beach3.jpg" alt="Kerala coastline" loading="lazy"><span class="badge bg-success destination-badge">Nature</span></div>
+                            <div class="card-body"><h2 class="h5 card-title fw-bold">Kerala</h2><span class="rating small"><i class="fas fa-star"></i> 4.9 <span class="text-muted">(98 reviews)</span></span><p class="card-text">Cruise peaceful backwaters and enjoy the lush landscapes of Kerala.</p></div>
+                            <div class="card-footer bg-white border-0 pt-0"><a href="booking.html" class="btn btn-primary w-100">Plan a Kerala trip</a></div>
+                        </article>
+                    </div>
+                    <div class="col-12 col-md-6 col-lg-4" data-filter-item data-category="city">
+                        <article class="card destination-card h-100">
+                            <div class="destination-image-wrap"><img src="images/city3.jpg" alt="Mumbai city skyline" loading="lazy"><span class="badge bg-success destination-badge">City</span></div>
+                            <div class="card-body"><h2 class="h5 card-title fw-bold">Mumbai</h2><span class="rating small"><i class="fas fa-star"></i> 4.6 <span class="text-muted">(74 reviews)</span></span><p class="card-text">Explore iconic landmarks, coastal views and the city's food scene.</p></div>
+                            <div class="card-footer bg-white border-0 pt-0"><a href="booking.html" class="btn btn-primary w-100">Plan a Mumbai trip</a></div>
+                        </article>
+                    </div>
+                    <div class="col-12 d-none" data-filter-empty>
+                        <div class="alert alert-info text-center mb-0">No destinations match your search.</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer text-center py-3"><p class="mb-0">© 2026 Chalo Chale Travel App</p></footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>

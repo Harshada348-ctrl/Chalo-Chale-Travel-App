@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book a Trip | Chalo Chale</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark site-navbar sticky-top">
+            <div class="container">
+                <a class="navbar-brand fw-bold" href="index.html"><i class="fa-solid fa-plane-departure me-2"></i>chalochale</a>
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#siteMenu" aria-controls="siteMenu" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+                <div class="collapse navbar-collapse" id="siteMenu">
+                    <ul class="navbar-nav ms-auto">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                        <li class="nav-item"><a class="nav-link" href="destinations.html">Destinations</a></li>
+                        <li class="nav-item"><a class="nav-link" href="packages.html">Packages</a></li>
+                        <li class="nav-item"><a class="nav-link active" href="booking.html" aria-current="page">Booking</a></li>
+                        <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+                    </ul>
+                    <div class="d-flex gap-2 ms-lg-3 py-2 py-lg-0">
+                        <a href="signup.html" class="btn btn-warning btn-sm">Sign up</a>
+                        <a href="login.html" class="btn btn-outline-light btn-sm">Login</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main class="content-page">
+        <section class="page-hero text-center">
+            <div class="container">
+                <span class="text-primary fw-bold text-uppercase">Your next trip is closer</span>
+                <h1 class="display-5 mt-2">Plan your journey</h1>
+                <p class="lead text-muted mb-0">Tell us a little about your trip and we’ll help you get started.</p>
+            </div>
+        </section>
+        <section class="py-5">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-8">
+                        <div class="card border-0 shadow-sm rounded-3">
+                            <div class="card-body p-4 p-md-5">
+                                <form action="#" method="post">
+                                    <div class="row g-3">
+                                        <div class="col-md-6">
+                                            <label class="form-label" for="bookingName">Full name</label>
+                                            <input class="form-control" id="bookingName" name="name" autocomplete="name" required>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label class="form-label" for="bookingEmail">Email address</label>
+                                            <input class="form-control" id="bookingEmail" name="email" type="email" autocomplete="email" required>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label class="form-label" for="destination">Destination</label>
+                                            <select class="form-select" id="destination" name="destination" required>
+                                                <option value="" selected disabled>Choose a destination</option>
+                                                <option>Goa</option><option>Jaipur</option><option>Agra</option>
+                                                <option>Kerala</option><option>Manali</option><option>Mumbai</option>
+                                            </select>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label class="form-label" for="travelDate">Preferred travel date</label>
+                                            <input class="form-control" id="travelDate" name="travelDate" type="date" required>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label class="form-label" for="travelers">Number of travelers</label>
+                                            <input class="form-control" id="travelers" name="travelers" type="number" min="1" value="2" required>
+                                        </div>
+                                        <div class="col-md-6">
+                                            <label class="form-label" for="package">Package preference</label>
+                                            <select class="form-select" id="package" name="package">
+                                                <option value="" selected>Help me choose</option>
+                                                <option>Goa Beach Package</option><option>Jaipur Cultural Tour</option>
+                                                <option>Agra Heritage Package</option><option>Kerala Backwaters</option>
+                                                <option>Manali Adventure</option><option>Mumbai City Explorer</option>
+                                            </select>
+                                        </div>
+                                        <div class="col-12">
+                                            <label class="form-label" for="requests">Special requests</label>
+                                            <textarea class="form-control" id="requests" name="requests" rows="4" placeholder="Anything else we should know?"></textarea>
+                                        </div>
+                                        <div class="col-12">
+                                            <button type="submit" class="btn btn-primary px-4">Send booking request <i class="fas fa-arrow-right ms-2"></i></button>
+                                        </div>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="pb-5">
+            <div class="container">
+                <div class="row justify-content-center">
+                    <div class="col-lg-8">
+                        <h2 class="h3 fw-bold text-center mb-4">Booking questions</h2>
+                        <div class="accordion" id="bookingFaq">
+                            <div class="accordion-item">
+                                <h3 class="accordion-header" id="faqPlanHeading">
+                                    <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#faqPlan" aria-expanded="true" aria-controls="faqPlan">
+                                        What happens after I send a booking request?
+                                    </button>
+                                </h3>
+                                <div id="faqPlan" class="accordion-collapse collapse show"
+                                    aria-labelledby="faqPlanHeading" data-bs-parent="#bookingFaq">
+                                    <div class="accordion-body">Our travel team will review your trip details and follow up to discuss availability and next steps.</div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h3 class="accordion-header" id="faqCustomizeHeading">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#faqCustomize" aria-expanded="false" aria-controls="faqCustomize">
+                                        Can I customize a package?
+                                    </button>
+                                </h3>
+                                <div id="faqCustomize" class="accordion-collapse collapse"
+                                    aria-labelledby="faqCustomizeHeading" data-bs-parent="#bookingFaq">
+                                    <div class="accordion-body">Yes. Add your preferences in the special requests field and we can discuss options with you.</div>
+                                </div>
+                            </div>
+                            <div class="accordion-item">
+                                <h3 class="accordion-header" id="faqPriceHeading">
+                                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                        data-bs-target="#faqPrice" aria-expanded="false" aria-controls="faqPrice">
+                                        Are the displayed package prices final?
+                                    </button>
+                                </h3>
+                                <div id="faqPrice" class="accordion-collapse collapse"
+                                    aria-labelledby="faqPriceHeading" data-bs-parent="#bookingFaq">
+                                    <div class="accordion-body">Prices shown are starting estimates. Final details depend on your dates, group size and selected options.</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer text-center py-3"><p class="mb-0">© 2026 Chalo Chale Travel App</p></footer>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
